@@ -1,0 +1,21 @@
+:root{--bg:#fafaf7;--fg:#1c1c1a;--muted:#6b6b66;--accent:#2f5d50;--line:#e4e4de}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ece8e6;--muted:#9a9a92;--accent:#7fc3ae;--line:#2a2a27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,'Times New Roman',serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);padding:28px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+header a.brand{font-size:1.4rem;font-weight:700;color:var(--fg);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font:15px system-ui,sans-serif}
+nav a:hover{color:var(--accent)}
+main{padding:40px 0 60px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .4em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font:14px system-ui,sans-serif}
+.post-list{list-style:none;padding:0;margin:0}
+.post-list li{padding:22px 0;border-bottom:1px solid var(--line)}
+.post-list h2{margin:0 0 4px;font-size:1.3rem}
+.post-list h2 a{text-decoration:none;color:var(--fg)}
+.post-list h2 a:hover{color:var(--accent)}
+.post-list p{margin:6px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font:14px system-ui,sans-serif}
