@@ -1,21 +1,22 @@
-:root{--bg:#fafaf7;--fg:#1c1c1a;--muted:#6b6b66;--accent:#2f5d50;--line:#e4e4de}
-@media (prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ece8e6;--muted:#9a9a92;--accent:#7fc3ae;--line:#2a2a27}}
+:root{--bg:#f6f8fd;--fg:#14203d;--muted:#5b6785;--accent:#1f4fd8;--line:#dde3f3;--bar:#1f4fd8;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1426;--fg:#e8edfb;--muted:#9aa7c7;--accent:#7ea2ff;--line:#223056;--bar:#16307f;--card:#131c35}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,'Times New Roman',serif}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line);padding:28px 0}
-header .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
-header a.brand{font-size:1.4rem;font-weight:700;color:var(--fg);text-decoration:none}
-nav a{margin-left:18px;color:var(--muted);text-decoration:none;font:15px system-ui,sans-serif}
-nav a:hover{color:var(--accent)}
-main{padding:40px 0 60px}
-h1{font-size:2rem;line-height:1.25;margin:0 0 .4em}
+header{background:var(--bar);padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header a.brand{display:flex;align-items:center;gap:12px;font:700 1.5rem system-ui,sans-serif;letter-spacing:.02em;color:#fff;text-decoration:none}
+header a.brand img{width:38px;height:38px;border-radius:9px;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+nav a{margin-left:18px;color:rgba(255,255,255,.85);text-decoration:none;font:500 15px system-ui,sans-serif}
+nav a:hover{color:#fff;text-decoration:underline}
+main.wrap{padding-top:44px;padding-bottom:60px}
+h1{font:700 2rem/1.25 system-ui,sans-serif;margin:0 0 .6em;color:var(--fg)}
 a{color:var(--accent)}
 .meta{color:var(--muted);font:14px system-ui,sans-serif}
 .post-list{list-style:none;padding:0;margin:0}
-.post-list li{padding:22px 0;border-bottom:1px solid var(--line)}
-.post-list h2{margin:0 0 4px;font-size:1.3rem}
+.post-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+.post-list h2{margin:0 0 4px;font:600 1.25rem system-ui,sans-serif}
 .post-list h2 a{text-decoration:none;color:var(--fg)}
 .post-list h2 a:hover{color:var(--accent)}
-.post-list p{margin:6px 0 0;color:var(--muted)}
+.post-list p{margin:8px 0 0;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font:14px system-ui,sans-serif}
