@@ -1,3 +1,3 @@
 # Atlante
 
-Per aggiungere un articolo: copia `posts/cinque-abitudini.html`, modificalo e aggiungi una voce in `index.html`.
+Per aggiungere un articolo: copia `posts/cinque-domande.html`, modificalo e aggiungi una voce in `index.html`.
